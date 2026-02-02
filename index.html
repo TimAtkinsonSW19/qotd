@@ -14,6 +14,9 @@
       width: 100%;
       text-align: center;
       overflow: hidden;
+      /* Hide all text the widget injects */
+      font-size: 0;
+      line-height: 0;
     }
 
     /* Force the AZQuotes image to fit the widget width */
@@ -25,7 +28,7 @@
       margin: 0 auto;
     }
 
-    /* Hide any 'more Quotes' link AZQuotes might inject */
+    /* Just in case it injects an extra 'more Quotes' link */
     #azquotes_container a[href*="quote_of_the_day.html"] {
       display: none !important;
     }
@@ -41,4 +44,3 @@
   </div>
 </body>
 </html>
-``
