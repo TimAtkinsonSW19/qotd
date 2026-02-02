@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Quote</title> <!-- browser tab title only, not shown in Halo -->
+  <title>Quote</title>
   <style>
     html, body {
       margin: 0;
@@ -12,12 +12,11 @@
 
     #azquotes_container {
       width: 100%;
-      height: 100%;
-      text-align: center;      /* optional */
-      overflow: hidden;        /* hides any overflow if the script misbehaves */
+      text-align: center;
+      overflow: hidden;
     }
 
-    /* Force the AZQuotes image to scale to the iframe/widget width */
+    /* Force the AZQuotes image to fit the widget width */
     #azquotes_container img {
       max-width: 100%;
       width: 100%;
@@ -26,7 +25,7 @@
       margin: 0 auto;
     }
 
-    /* Safety net: hide that “more Quotes” link if the script injects one too */
+    /* Hide any 'more Quotes' link AZQuotes might inject */
     #azquotes_container a[href*="quote_of_the_day.html"] {
       display: none !important;
     }
@@ -34,8 +33,12 @@
 </head>
 <body>
   <div id="azquotes_container">
-    https://www.azquotes.com/widgets/link/qu_c_i.js</script>
-    <!-- no <small>, no “more Quotes” in our own HTML -->
+    <!-- AZQuotes image widget -->
+    <script
+      type="text/javascript"
+      src="https://www.azquotes.com/widgets/link/qu_c_i.js">
+    </script>
   </div>
 </body>
 </html>
+``
